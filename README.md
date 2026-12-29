@@ -15,7 +15,7 @@ I'm **Pierre Kwakye**, I’m a Computer Science student at [Florida Internationa
 
 ### Interests
 - **Software Engineering**
-- **Web & App Development**
+- **Data Analysis**
 - **Game Development & Programming**
 
 ---
